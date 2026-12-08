@@ -1,322 +1,181 @@
+# 👋 Hey, I'm Aditya Anand!
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0A2A5E,100:00BFFF&height=230&section=header&text=ADITYA%20ANAND&fontSize=52&fontColor=00BFFF&fontAlignY=38&desc=CYBERSECURITY%20%E2%80%A2%20MACHINE%20LEARNING%20%E2%80%A2%20DATA%20ANALYSIS&descAlignY=63&descSize=17&animation=twinkling" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:0077B6,100:00D9FF&height=200&section=header&text=ADITYA%20ANAND&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Aspiring%20Data%20Scientist%20%7C%20Developer%20%7C%20Problem%20Solver&descAlignY=60&descSize=16" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=700&color=00BFFF&center=true&vCenter=true&width=750&lines=%3E+initializing;%3E+loading+security+modules...;%3E+connecting+to+ML+pipeline...;%3E+analyzing+data...;%3E+system+online+%E2%9C%93" />
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Aspiring+Data+Scientist;Exploring+Machine+Learning+%26+AI;Turning+Data+Into+Insights;Building+Real-World+Projects;Learning+Something+New+Every+Day)](https://git.io/typing-svg)
 
-<br><br>
-
-<img src="https://img.shields.io/badge/STATUS-ONLINE-00BFFF?style=for-the-badge&labelColor=050505"/>
-<img src="https://img.shields.io/badge/SECURITY-ACTIVE-00BFFF?style=for-the-badge&labelColor=050505"/>
-<img src="https://img.shields.io/badge/ML-ONLINE-00BFFF?style=for-the-badge&labelColor=050505"/>
-<img src="https://img.shields.io/badge/DATA-ANALYSIS-00BFFF?style=for-the-badge&labelColor=050505"/>
-
-</div>
-
----
-<div align="center">
-
-# `ADITYA ANAND`
-
-### `CYBERSECURITY`  •  `MACHINE LEARNING`  •  `DATA ANALYSIS`
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=700&color=00FF88&center=true&vCenter=true&width=700&lines=%3E+initializing+profile...;%3E+loading+security+modules...;%3E+connecting+to+ML+pipeline...;%3E+analyzing+data...;%3E+system+online+%E2%9C%93" alt="Typing animation" />
+![Profile Views](https://komarev.com/ghpvc/?username=anandaditya6626-debug&color=00D9FF&style=for-the-badge&label=PROFILE+VIEWS)
+![GitHub followers](https://img.shields.io/github/followers/anandaditya6626-debug?style=for-the-badge&color=0077B6)
+![GitHub stars](https://img.shields.io/github/stars/anandaditya6626-debug?style=for-the-badge&color=00D9FF)
 
 </div>
 
 ---
 
-```text
-┌──────────────────────────────────────────────────────────────┐
-│  SYSTEM STATUS                                               │
-│                                                              │
-│  > identity      : ADITYA ANAND                              │
-│  > domain        : CYBER × AI × DATA                         │
-│  > environment   : LINUX / WINDOWS                           │
-│  > status        : ONLINE                                    │
-│  > objective     : BUILD • LEARN • SECURE                    │
-│                                                              │
-│  [████████████████████████████████████████] 100%             │
-└──────────────────────────────────────────────────────────────┘
-```
+## 🧑‍💻 About Me
 
-## `whoami`
+I'm **Aditya Anand**, a Computer Science and Design undergraduate passionate about Data Science, Machine Learning and building technology that solves real-world problems.
 
-```python
-class AdityaAnand:
-    role = "Computer Science & Design Student"
-    focus = [
-        "Cybersecurity",
-        "Machine Learning",
-        "Data Analysis"
-    ]
+- 🎓 B.Tech in Computer Science and Design
+- 🏫 Dr. B. C. Roy Engineering College
+- 📅 Expected Graduation: 2029
+- 🎯 Career Goal: Data Scientist
+- 🧠 Interested in Data Science, Machine Learning, AI and Cybersecurity
+- 🔭 Currently strengthening my skills in Data Science and C++ DSA
+- 🚀 Focused on building practical, real-world projects
+- 🏆 Participated in SIH 2026 internal hackathon selection with a blockchain-based honey traceability project
+- 💡 I enjoy turning ideas into functional applications and intelligent solutions.
 
-    currently_learning = [
-        "Network Security",
-        "Machine Learning",
-        "Data Visualization",
-        "Data Analytics"
-    ]
-
-    mindset = "Learn → Build → Break → Improve"
-```
-
-I'm **Aditya Anand**, a Computer Science & Design student exploring the intersection of **cybersecurity, intelligent systems, and data**.
-
-I enjoy understanding how systems work, analyzing information, experimenting with machine learning, and building projects that solve practical problems.
-
-> **Better systems. Safer data. Smarter decisions.**
+> "Learning by building. Improving by experimenting. Growing by solving real-world problems."
 
 ---
 
-## `./skills`
+## ⚙️ Tech Stack & Tools
 
-### `PROGRAMMING`
+### Programming Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,c,js,html,css,sql&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,cpp,c,js,html,css" />
 </p>
 
-### `MACHINE LEARNING / DATA`
+### Data Science & Machine Learning
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch&theme=dark" />
+<img src="https://skillicons.dev/icons?i=anaconda,mysql" />
 </p>
 
-```text
-Python          ███████████████████░░  90%
-Data Analysis   ████████████████░░░░░  80%
-Machine Learning██████████████░░░░░░░  70%
-C               █████████████████░░░░  85%
-SQL             ███████████████░░░░░░  75%
-```
+- NumPy
+- Pandas
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- Exploratory Data Analysis
+- Machine Learning Fundamentals
+- Data Visualization
 
-### `SECURITY / SYSTEMS`
+### Development & Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=linux,git,github,docker&theme=dark" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,linux" />
 </p>
 
-```text
-Network Security
-Cybersecurity Fundamentals
-Linux
-Git & GitHub
-System Fundamentals
-```
+- Jupyter Notebook
+- Google Colab
+- SQL
+- Power BI (learning path)
+- Streamlit (project deployment path)
 
 ---
 
-## `./toolkit`
+## 🚀 Featured Projects
 
-| DOMAIN             | TOOLS                                      |
-| :----------------- | :----------------------------------------- |
-| `LANGUAGES`        | Python • C • JavaScript • SQL              |
-| `DATA`             | NumPy • Pandas • Matplotlib                |
-| `MACHINE LEARNING` | Scikit-learn • TensorFlow • PyTorch        |
-| `SECURITY`         | Linux • Networking • Security Fundamentals |
-| `DEVELOPMENT`      | HTML • CSS • JavaScript                    |
-| `TOOLS`            | Git • GitHub • VS Code • Docker            |
+### 📊 Data Science & Machine Learning
 
----
+| Project | Description |
+|---|---|
+| Sales & Demand Forecasting | Exploring predictive analytics and business demand forecasting |
+| AI Hand Detector | Computer vision-based hand detection application |
+| Budget Buddy | Personal finance and savings planning application |
 
-## `./featured-projects`
+### 💻 Software Development
 
-> `Projects are where theory gets tested.`
+| Project | Description |
+|---|---|
+| [Nexora](https://nexora-seven-sooty.vercel.app/) | Modern web application |
+| [VeloraCRM](https://github.com/anandaditya6626-debug) | Client Lead Management System |
+| [Brew Haven Cafe](https://github.com/anandaditya6626-debug) | Modern cafe website |
+| [CodeMentor](https://github.com/anandaditya6626-debug/CODEMENTOR) | Personal code editor and compiler project |
 
-### 🛡️ `CYBERSECURITY`
+### 🌐 Live Projects
 
-**Security & Threat Detection Systems**
-
-```text
-[ SECURITY ]
-    ↓
-Network / System Data
-    ↓
-Threat Analysis
-    ↓
-Detection
-    ↓
-Response
-```
-
-Focus areas:
-
-* Network security
-* Threat detection
-* Security monitoring
-* Vulnerability awareness
-* Secure system design
+- [Personal Portfolio](https://future-fs-01-livid-iota.vercel.app/)
+- [Nexora](https://nexora-seven-sooty.vercel.app/)
+- [Budget Buddy](https://budget-buddy-two-kappa.vercel.app/)
+- [AI Hand Detector](https://hand-detector-two.vercel.app/)
 
 ---
 
-### 🤖 `MACHINE-LEARNING`
+## 🏆 Hackathons & Experience
 
-**Intelligent Detection & Prediction**
+### Smart India Hackathon 2026 – Internal Hackathon Selection
 
-```text
-DATA
- ↓
-PREPROCESSING
- ↓
-FEATURE ENGINEERING
- ↓
-MODEL
- ↓
-PREDICTION
- ↓
-EVALUATION
-```
+**Project: Honey Chain**
 
-Focus areas:
+A blockchain-based honey traceability and smart beekeeping management system.
 
-* Classification
-* Regression
-* Model evaluation
-* Feature engineering
-* Applied machine learning
+Key concepts explored:
 
----
+- Blockchain-based honey traceability
+- Hive-to-Home product verification
+- AI/ML-based hive health monitoring
+- Honey production prediction
+- IoT-based smart beehive monitoring
 
-### 📊 `DATA-ANALYSIS`
+### Future Interns – Full Stack Web Development Intern
 
-**Turning raw data into useful insights**
+Worked on practical development tasks involving:
 
-```text
-RAW DATA
-   ↓
-CLEAN
-   ↓
-ANALYSE
-   ↓
-VISUALIZE
-   ↓
-INSIGHT
-```
-
-Focus areas:
-
-* Exploratory Data Analysis
-* Data cleaning
-* Visualization
-* Statistical analysis
-* Pattern discovery
+- Personal portfolio development
+- Client Lead Management System (VeloraCRM)
+- Brew Haven Cafe website
+- Responsive UI and interactive web experiences
 
 ---
 
-## `./currently-learning`
+## 📚 Currently Learning
 
-```text
-[01] █████████████████░░░  Cybersecurity
-[02] ███████████████░░░░░  Machine Learning
-[03] ███████████████░░░░░  Data Analysis
-[04] █████████████░░░░░░░  Network Security
-[05] ████████████░░░░░░░░  Advanced Python
-```
-
-### `CURRENT OBJECTIVES`
-
-* [x] Learn programming fundamentals
-* [x] Start building real projects
-* [ ] Deepen cybersecurity knowledge
-* [ ] Build practical ML projects
-* [ ] Develop stronger data-analysis skills
-* [ ] Build security-focused applications
-* [ ] Contribute to open source
+- Advanced Python for Data Science
+- Data Analysis and Exploratory Data Analysis
+- Statistics and Probability
+- SQL for Data Analytics
+- Machine Learning
+- C++ and Data Structures & Algorithms
+- Real-world dataset analysis
 
 ---
 
-## `./github-stats`
+## 📈 GitHub Statistics
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=anandaditya6626-debug&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00FF88&icon_color=00FF88&text_color=C9D1D9&ring_color=00FF88" height="180" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=anandaditya6626-debug&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00D9FF&icon_color=00D9FF&text_color=FFFFFF" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anandaditya6626-debug&layout=compact&hide_border=true&bg_color=0D1117&title_color=00FF88&text_color=C9D1D9" height="180" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anandaditya6626-debug&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00D9FF&text_color=FFFFFF" />
 
-</div>
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=anandaditya6626-debug&hide_border=true&background=0D1117&ring=00FF88&fire=00FF88&currStreakLabel=00FF88&sideLabels=C9D1D9&dates=666666" />
+<img width="90%" src="https://streak-stats.demolab.com?user=anandaditya6626-debug&theme=tokyonight&hide_border=true&background=050816&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF" />
 
 </div>
 
 ---
 
-## `./activity`
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=anandaditya6626-debug&bg_color=0D1117&color=00FF88&line=00FF88&point=FFFFFF&area=true&hide_border=true" width="95%" />
-
-</div>
-
----
-
-## `./terminal`
-
-```bash
-$ whoami
-
-aditya@github:~$ echo "Cybersecurity × ML × Data"
-
-Cybersecurity × ML × Data
-
-$ ./build_future.sh
-
-[+] learning...
-[+] experimenting...
-[+] building...
-[+] analyzing...
-[+] securing...
-
->>> process completed successfully.
-```
-
----
-
-## `./philosophy`
-
-<div align="center">
-
-### `LEARN → BUILD → BREAK → UNDERSTAND → IMPROVE`
-
-> **"Curiosity builds the system.
-> Discipline makes it reliable."**
-
-</div>
-
----
-
-## `./connect`
+## 🤝 Let's Connect
 
 <div align="center">
 
 <a href="https://github.com/anandaditya6626-debug">
-<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00FF88" />
+<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00FF88" />
+<a href="mailto:aditya07anand@gmail.com">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://future-fs-01-livid-iota.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-00D9FF?style=for-the-badge&logo=vercel&logoColor=black"/>
 </a>
 
 </div>
 
-<br>
+---
 
 <div align="center">
 
-```text
-┌──────────────────────────────────────────────┐
-│                                              │
-│   aditya@github:~$ keep_building...          │
-│                                              │
-└──────────────────────────────────────────────┘
-```
+### 💻 "Data is everywhere. Insights are hidden. Let's discover them."
 
-### `// END OF PROFILE`
+**Thanks for visiting my profile! ⭐**
 
-<img src="https://komarev.com/ghpvc/?username=anandaditya6626-debug&label=PROFILE+VIEWS&color=00ff88&style=flat" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:0077B6,100:050816&height=100&section=footer" width="100%"/>
 
 </div>
