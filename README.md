@@ -25,7 +25,7 @@ I'm **Aditya Anand**, a Computer Science and Design undergraduate passionate abo
 - 🧠 Interested in Data Science, Machine Learning, AI and Cybersecurity
 - 🔭 Currently strengthening my skills in Data Science and C++ DSA
 - 🚀 Focused on building practical, real-world projects
-- 🏆 Participated in SIH 2026 internal hackathon selection with a blockchain-based honey traceability project
+- 🏆 Selected in my college's internal hackathon for SIH 2026 with a blockchain-based honey traceability project
 - 💡 I enjoy turning ideas into functional applications and intelligent solutions.
 
 > "Learning by building. Improving by experimenting. Growing by solving real-world problems."
@@ -64,8 +64,8 @@ I'm **Aditya Anand**, a Computer Science and Design undergraduate passionate abo
 - Jupyter Notebook
 - Google Colab
 - SQL
-- Power BI (learning path)
-- Streamlit (project deployment path)
+- Power BI (learning)
+- Streamlit (exploring)
 
 ---
 
@@ -156,6 +156,10 @@ Worked on practical development tasks involving:
 
 <a href="https://github.com/anandaditya6626-debug">
 <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/aditya-anand-953816289/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <a href="mailto:aditya07anand@gmail.com">
